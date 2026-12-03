@@ -1,18 +1,22 @@
 # Release log for the jME-TTF library
 
+## v4.0.0
+
++ Update JMonkeyEngine to v3.10.0-stable .
+
 ## v4.0.0-test1
 
 + To build this project, Java v17 or higher is now required (due to Gradle).
 + Remove 3 AWT-dependent classes:
-  `GlyphAWT`, `TrueTypeAWT`, an `TrueTypeLoaderAWT`. (API change)
-+ Update JMonkeyEngine to v3.10.0-beta2.
+  `GlyphAWT`, `TrueTypeAWT`, and `TrueTypeLoaderAWT`. (API change)
++ Update JMonkeyEngine to v3.10.0-beta2 .
 + Publish releases via the Central Publisher Portal instead of OSSRH.
 
 ## v3.0.1
 
 + Bugfix:  material definitions lack support for GLSL versions > 100
 + Delete carriage-return characters from text files.
-+ Upgrade JMonkeyEngine to v3.6.1-stable.
++ Upgrade JMonkeyEngine to v3.6.1-stable .
 
 ## v3.0.0
 
@@ -20,15 +24,15 @@
   of JME's parameterized `AssetKey` class. (API change)
 + Rename the `getIntenisty()` method in the `BlurText` class. (API change)
 + Split off 2 sub-projects:  JmeTtfExamples and JmeTtfLibrary.
-+ Upgrade JMonkeyEngine to v3.6.0-stable.
++ Upgrade JMonkeyEngine to v3.6.0-stable .
 
 ## v2.2.4
 
-Upgrade JME to v3.4.0-stable.
+Upgrade JME to v3.4.0-stable .
 
 ## v2.2.3+for34
 
-Upgrade JME to v3.4.0-beta3.
+Upgrade JME to v3.4.0-beta3 .
 
 ## v2.2.3
 
