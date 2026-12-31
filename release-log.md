@@ -3,6 +3,8 @@
 ## v4.0.0
 
 + Update JMonkeyEngine to v3.10.0-stable .
++ Target Java v11.
++ Publish releases from GitHub Actions.
 
 ## v4.0.0-test1
 
